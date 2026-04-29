@@ -1,0 +1,35 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:orientation="vertical"
+    android:padding="6dp">
+
+    <FrameLayout
+        android:id="@+id/layout_sticker_item_card"
+        android:layout_width="match_parent"
+        android:layout_height="112dp"
+        android:background="@drawable/bg_profile_stat_card"
+        android:foreground="?attr/selectableItemBackgroundBorderless"
+        android:padding="10dp">
+
+        <ImageView
+            android:id="@+id/iv_sticker_item_preview"
+            android:layout_width="match_parent"
+            android:layout_height="match_parent"
+            android:adjustViewBounds="false"
+            android:contentDescription="@string/sticker_library_item_preview"
+            android:scaleType="fitCenter" />
+    </FrameLayout>
+
+    <TextView
+        android:id="@+id/tv_sticker_item_label"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="8dp"
+        android:maxLines="1"
+        android:text="@string/sticker_library_item_label"
+        android:textColor="@color/screen_subtitle"
+        android:textSize="12sp" />
+
+</LinearLayout>

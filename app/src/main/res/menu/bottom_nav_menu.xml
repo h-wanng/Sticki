@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8"?>
+<menu xmlns:android="http://schemas.android.com/apk/res/android">
+    <item
+        android:id="@+id/nav_notes"
+        android:title="@string/notes"
+        android:icon="@drawable/ic_note_selector"/>
+    <item
+        android:id="@+id/nav_timeline"
+        android:title="@string/time_line"
+        android:icon="@drawable/ic_timeline_selector"/>
+    <item
+        android:id="@+id/nav_profile"
+        android:title="@string/my"
+        android:icon="@drawable/ic_profile_selector"/>
+</menu>

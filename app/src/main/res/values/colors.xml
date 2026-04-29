@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="black">#FF000000</color>
+    <color name="white">#FFFFFFFF</color>
+    <color name="selector_nav_color">#333333</color>
+    <color name="background">#F5F1EA</color>
+    <color name="lemon_yellow">#FFFACD</color>
+    <color name="screen_title">#272522</color>
+    <color name="screen_subtitle">#756D62</color>
+    <color name="stage_surface">#FFFDF8</color>
+    <color name="stage_stroke">#F0E6D5</color>
+    <color name="action_surface">#FFF9EF</color>
+    <color name="action_stroke">#EEE1C8</color>
+    <color name="note_start">#F7F1CC</color>
+    <color name="note_end">#F1E3B1</color>
+    <color name="note_stroke">#E9D47B</color>
+    <color name="note_title">#5D574A</color>
+    <color name="note_body">#2F271B</color>
+    <color name="note_label">#5E5646</color>
+    <color name="calendar_adjacent_day">#B1A79C</color>
+    <color name="note_pin_start">#FFFCE9</color>
+    <color name="note_pin_end">#F6D96A</color>
+    <color name="note_chip_fill">#33FFFCEF</color>
+    <color name="profile_divider">#1FD3C8B8</color>
+    <color name="nav_surface">#F7F0E3</color>
+    <color name="nav_stroke">#E8DCC7</color>
+    <color name="nav_icon">#7A7064</color>
+    <color name="nav_icon_active_fill">#F6EFCB</color>
+    <color name="nav_icon_active_stroke">#5A5247</color>
+    <color name="nav_press">#24D7CDBB</color>
+</resources>

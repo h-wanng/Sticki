@@ -1,0 +1,31 @@
+<resources xmlns:tools="http://schemas.android.com/tools">
+    <!-- Base application theme. -->
+    <style name="Base.Theme.Sticki" parent="Theme.Material3.DayNight.NoActionBar">
+        <!-- Customize your light theme here. -->
+        <!-- <item name="colorPrimary">@color/my_light_primary</item> -->
+    </style>
+
+    <style name="Theme.Sticki" parent="Base.Theme.Sticki" />
+
+    <style name="Widget.BottomNavigationView.NoHighlight" parent="Widget.MaterialComponents.BottomNavigationView">
+        <item name="itemRippleColor">@android:color/transparent</item>
+        <item name="itemActiveIndicatorStyle">@style/NoActiveIndicator</item>
+    </style>
+
+    <!-- 关闭 Material 3 的选中指示器 -->
+    <style name="NoActiveIndicator">
+        <item name="android:width">0dp</item>
+        <item name="android:height">0dp</item>
+        <item name="android:color">@android:color/transparent</item>
+    </style>
+
+    <style name="AppTheme" parent="Theme.AppCompat.Light.DarkActionBar">
+        <!-- 沉浸式状态栏 -->
+        <item name="android:windowTranslucentStatus">true</item>
+        <!-- 沉浸式导航栏 -->
+        <item name="android:windowTranslucentNavigation">true</item>
+        <!-- 避免内容被状态栏和导航栏遮挡 -->
+        <item name="android:windowLightStatusBar">true</item>
+        <item name="android:windowLightNavigationBar">true</item>
+    </style>
+</resources>

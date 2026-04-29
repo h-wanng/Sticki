@@ -1,0 +1,78 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@drawable/bg_notes_home"
+    android:paddingTop="20dp"
+    android:paddingBottom="20dp"
+    tools:context=".fragment.NotesFragment">
+
+    <androidx.constraintlayout.widget.Guideline
+        android:id="@+id/guideline_hero_start"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        app:layout_constraintGuide_begin="12dp" />
+
+    <androidx.constraintlayout.widget.Guideline
+        android:id="@+id/guideline_hero_end"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        app:layout_constraintGuide_end="12dp" />
+
+    <TextView
+        android:id="@+id/tv_brand"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginStart="20dp"
+        android:text="@string/app_name"
+        android:textColor="@color/screen_subtitle"
+        android:textSize="13sp"
+        android:letterSpacing="0.08"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toTopOf="parent" />
+
+    <TextView
+        android:id="@+id/tv_page_title"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginStart="20dp"
+        android:layout_marginTop="6dp"
+        android:text="@string/notes_header_title"
+        android:textColor="@color/screen_title"
+        android:textSize="28sp"
+        android:textStyle="bold"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toBottomOf="@id/tv_brand" />
+
+    <ImageButton
+        android:id="@+id/btn_add_note"
+        android:layout_width="40dp"
+        android:layout_height="40dp"
+        android:layout_marginEnd="20dp"
+        android:background="@drawable/bg_round_action_button"
+        android:contentDescription="@string/new_note"
+        android:padding="10dp"
+        android:scaleType="centerInside"
+        android:src="@drawable/ic_plus_button_selector"
+        app:layout_constraintBottom_toBottomOf="@id/tv_page_title"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintTop_toTopOf="@id/tv_page_title" />
+
+    <dev.wang.sticki.view.StickyNoteStackView
+        android:id="@+id/sticky_note_hero"
+        android:layout_width="0dp"
+        android:layout_height="wrap_content"
+        android:rotation="-0.5"
+        app:layout_constraintBottom_toBottomOf="parent"
+        app:layout_constraintEnd_toStartOf="@id/guideline_hero_end"
+        app:layout_constraintStart_toEndOf="@id/guideline_hero_start"
+        app:layout_constraintTop_toTopOf="parent"
+        app:layout_constraintVertical_bias="0.59"
+        app:stackCount="4"
+        app:topNoteText="@string/notes_hero_preview" />
+
+</androidx.constraintlayout.widget.ConstraintLayout>
